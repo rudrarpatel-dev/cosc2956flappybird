@@ -1,5 +1,6 @@
-import logo from './logo.svg';
-import './App.css';
+import birdImg from "./images/bird.png";
+import pipeTopImg from "./images/pipe-top.png";
+
 
 function App() {
   return (
